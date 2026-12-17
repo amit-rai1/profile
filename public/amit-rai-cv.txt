@@ -1,0 +1,52 @@
+Amit Rai
+Assistant Professor | Full Stack Developer
+Balrampur, Uttar Pradesh, India
+Email: amit.rai@example.com
+LinkedIn: https://www.linkedin.com/in/your-profile
+GitHub: https://github.com/your-username
+
+PROFILE
+Assistant Professor, full stack developer, and technical trainer with nearly
+three years of teaching and training experience. Experienced in web
+applications, REST APIs, database-driven applications, and teaching
+programming, data structures, DBMS, Python, C++, and full stack development.
+
+EXPERIENCE
+Assistant Professor / Trainer cum Developer — M.L.K. (P.G.) College, Balrampur
+Dates: add dates
+Teaching undergraduate computer applications and supporting practical,
+project-led learning across programming, databases, and full stack development.
+
+Full Stack Developer — Celetel Technologies, Noida
+Dates: add dates
+Contributed to web application development, REST APIs, and database-driven
+product features across the stack.
+
+Full Stack Development / Industrial Training — SmartData Enterprises
+Dates: add dates
+Practical experience with full stack workflows, web technologies, and
+collaborative software development.
+
+EDUCATION
+Master of Computer Applications (MCA) — Babu Banarasi Das University, 2022
+Bachelor of Computer Applications (BCA) — Babu Banarasi Das University, 2019
+
+TECHNICAL SKILLS
+Programming: C++, Python, JavaScript
+Frontend: HTML5, CSS3, Bootstrap, React.js, Angular
+Backend: Node.js, Express.js, REST APIs
+Database: MongoDB, MySQL
+Interests: AI & Machine Learning, Cyber Security, DSA, Generative AI,
+Cloud Technologies
+
+TEACHING AREAS
+Programming and problem-solving; Data Structures and Algorithms; Python;
+Database Management Systems; Full Stack Development; Operating Systems.
+
+RESEARCH INTERESTS
+Artificial Intelligence and Machine Learning; Cyber Security; Generative AI
+and Large Language Models; Domain Generalization; Out-of-Distribution Detection.
+
+EDIT BEFORE SHARING
+Replace the example email and profile URLs, confirm experience dates, and
+customize project details before using this CV professionally.
