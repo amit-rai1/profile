@@ -168,19 +168,19 @@ export const research = [
     title: "Cyber Security",
     description: "Building safer, more resilient digital systems.",
   },
-  {
-    number: "03",
-    title: "Generative AI & Large Language Models",
-    description: "Exploring emerging generative models and responsible use.",
-  },
-  {
-    number: "04",
-    title: "Domain Generalization",
-    description: "Models that remain useful beyond their training domain.",
-  },
-  {
-    number: "05",
-    title: "Out-of-Distribution Detection",
-    description: "Recognizing when incoming data differs from expectations.",
-  },
+  // {
+  //   number: "03",
+  //   title: "Generative AI & Large Language Models",
+  //   description: "Exploring emerging generative models and responsible use.",
+  // },
+  // {
+  //   number: "04",
+  //   title: "Domain Generalization",
+  //   description: "Models that remain useful beyond their training domain.",
+  // },
+  // {
+  //   number: "05",
+  //   title: "Out-of-Distribution Detection",
+  //   description: "Recognizing when incoming data differs from expectations.",
+  // },
 ];
